@@ -14,7 +14,7 @@
 
 ## 抓取原理
 
-两条独立的路径，谁先命中就立刻复制并停止后续工作：
+两条独立的路径，谁先命中就立刻复制并停止后续工作： 
 
 1. **本地存储**：hook `SharedPreferencesImpl` 的 `getString` / `getAll`，
    从键值里找 `wskey`。
